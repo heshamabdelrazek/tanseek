@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تنسيق الملابس</title>
+<style>body{font-family:Tahoma;background:#fff5f7;text-align:center;padding:20px}.box{background:#fff;max-width:450px;margin:auto;padding:20px;border-radius:15px;box-shadow:0 2px 10px #ddd}select,button{width:100%;padding:12px;margin:8px 0;font-size:18px;border-radius:10px}button{background:#d6336c;color:#fff;border:0}img{width:100%;border-radius:12px;margin-top:10px}p{text-align:right;font-size:18px;line-height:1.8}</style>
+</head><body><div class="box">
+<h2>👗 تنسيق الملابس</h2>
+<p style="text-align:center;color:#888">برمجة: د هشام عبدالرازق عبدالمحسن</p>
+<p style="text-align:center">اختاري لون القطعة الأساسية، وهنقولك تلبسي معاها إيه</p>
+<select id="c"><option>أبيض</option><option>أسود</option><option>بينك فاتح</option><option>أزرق سماوي</option><option>بيج</option><option>أحمر</option><option>كحلي</option><option>زيتي</option><option>نبيتي</option><option>رمادي</option><option>بني</option><option>موف</option><option>أصفر</option></select>
+<button onclick="show()">نسّقي لي</button><div id="r"></div>
+<p style="text-align:center;color:#d6336c">🤲 صدقة جارية عن أمي وأبي، لا تنسوهم من دعائكم بالرحمة والمغفرة</p>
+</div><script>
+const d={"أبيض":["بيج، جينز أزرق، بينك فاتح","بني أو بيج","دهبي","بيج أو بينك فاتح","white.jpg"],"أسود":["بيج، أبيض، رمادي","أسود أو بيج","فضي أو دهبي","بيج أو أبيض","black.jpg"],"بينك فاتح":["أبيض، رمادي فاتح، بيج","أبيض أو بيج","فضي","أبيض أو بيج","pink.jpg"],"أزرق سماوي":["أبيض، بيج، جينز غامق","أبيض أو بيج","فضي","أبيض أو بيج","blue.jpg"],"بيج":["زيتي، بني، أبيض","بني","دهبي","بني فاتح أو بيج","beige.jpg"],"أحمر":["أسود، بيج، جينز أزرق","أسود أو بيج","دهبي","أسود أو بيج","red.jpg"],"كحلي":["أبيض، بيج، جينز فاتح","بيج أو أبيض","فضي","بيج أو أبيض","navy.jpg"],"زيتي":["بيج، أبيض، بني فاتح","بني","دهبي","بيج","olive.jpg"],"نبيتي":["بيج، أسود، رمادي","أسود أو بيج","دهبي","بيج","burgundy.jpg"],"رمادي":["أبيض، بينك فاتح، أسود","أبيض أو أسود","فضي","بينك فاتح أو أبيض","gray.jpg"],"بني":["بيج، أبيض، زيتي","بيج","دهبي","بيج أو كريمي","brown.jpg"],"موف":["أبيض، رمادي فاتح، بيج","أبيض أو بيج","فضي","أبيض أو رمادي فاتح","mauve.jpg"],"أصفر":["أبيض، جينز أزرق، بيج","أبيض أو بني فاتح","دهبي","أبيض أو بيج","yellow.jpg"]};
+function show(){let v=document.getElementById('c').value,a=d[v];document.getElementById('r').innerHTML=`<img src="${a[4]}"><p>👚 <b>يلبق مع ${v}:</b> ${a[0]}<br>👠 <b>الشوز والشنطة:</b> ${a[1]}<br>💍 <b>الإكسسوار:</b> ${a[2]}<br>🧕 <b>الطرحة:</b> ${a[3]}</p>`;}
+</script></body></html>
